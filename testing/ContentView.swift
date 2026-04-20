@@ -13,7 +13,8 @@ struct ContentView: View {
             Image(systemName: "flag")
                 .imageScale(.large)
                 .foregroundStyle(.tint)
-            Text("Fun with Git")
+            Text("Fun")
+            Text("Yes")
         }
         .padding()
     }
