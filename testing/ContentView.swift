@@ -17,6 +17,7 @@ struct ContentView: View {
             Text("Yes")
             Text("More text")
             Text("Commit 1")
+            Text("Commit 2")
         }
         .padding()
     }
